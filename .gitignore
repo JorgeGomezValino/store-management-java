@@ -1,0 +1,8 @@
+/build/
+/dist/
+/nbproject/private/
+/baseDatos.properties
+*.jar
+*.class
+*.log
+.DS_Store
